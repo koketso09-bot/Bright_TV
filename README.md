@@ -1,6 +1,6 @@
 # BrightTV Viewership Analytics Case Study
 
-##📌 Project Overview
+## Project Overview📌
 
 This repository contains the exploratory data analysis (EDA), KPIs, and strategic insights derived from the BrightTV dataset. The objective of this analysis is to support BrightTV’s CEO and the Customer Value Management (CVM) team in growing the company's subscription base for the current financial year.
 
@@ -13,7 +13,7 @@ The analysis addresses four core business questions:
 
 ---
 
-##📂 Dataset Description & Notes
+## Dataset Description & Notes 📂 
 
 The dataset contains user profiles and viewer transaction logs (split per session).
 
@@ -24,7 +24,7 @@ Critical Data Notes:
 · Total Base in Sample: 10,000 unique userIDs.
 · Total Watch Time Analyzed: 37.30 hours (representing aggregated sample watch hours / 2,238 watch minutes).
 
-Data Dictionary (Key Fields)
+### Data Dictionary (Key Fields)
 
 Column Description
 userID Unique identifier for the BrightTV subscriber.
@@ -40,7 +40,7 @@ Race, Sex, age_group Demographic attributes (african, coloured, indian_asian, wh
 
 ---
 
-##📊 Key Performance Indicators (KPIs)
+## Key Performance Indicators (KPIs)📊
 
 KPI Metric Value / Finding Business Interpretation
 Total Registered Users (Sample) 10,000 Total user profiles in dataset.
@@ -63,9 +63,9 @@ Unknown/Demographic Gaps Unknown Race (1.54 hrs), None Surname/Province Indicate
 
 ---
 
-##🔍 Insights & Analysis (Mapped to Presentation Topics)
+## Insights & Analysis (Mapped to Presentation Topics)🔍 
 
-1. User and Usage Trends
+### 1. User and Usage Trends
 
 · Geographic Concentration: Gauteng dominates both subscriber count (36.5%) and watch hours (29.5%). However, Eastern Cape punches above its weight in watch hours (5.57 hrs) despite having only 690 users—driven largely by female viewers (2.99 hrs, >53% of EC consumption).
 · Weekday vs. Weekend Behavior: Consumption peaks on Saturday (7.28 hrs), heavily driven by Mid-day viewing (4.67 hrs on Sat Mid-day alone). Monday is the weakest day (3.62 hrs).
@@ -75,7 +75,7 @@ Unknown/Demographic Gaps Unknown Race (1.54 hrs), None Surname/Province Indicate
   · Gender: 86% of watch hours are male. Female consumption is concentrated in Eastern Cape and KZN.
 · Channel Concentration: The Top 5 channels account for 60.25% of user engagement (6,025 counts out of 10,000). Sports channels (Supersport Live Events, ICC Cricket World Cup 2011, SuperSport Blitz) and Music (Channel O, Trace TV) dominate.
 
-2. Factors Influencing Consumption
+### 2. Factors Influencing Consumption
 
 · Time of Day & Day of Week: Mid-day weekend slots (especially Saturday Mid-day) are the strongest consumption drivers. Overnight (especially Thursday overnight at 2.87 hrs) shows a niche spike, potentially live international sports.
 · Content Genre: Sports is the single largest driver (41.9%). When live events (e.g., ICC Cricket World Cup, Supersport Live Events) occur during daytime/weekends, they generate "extra long duration" sessions (e.g., 301 mins / 5.02 hrs in single sessions).
@@ -83,7 +83,7 @@ Unknown/Demographic Gaps Unknown Race (1.54 hrs), None Surname/Province Indicate
 · Demographics: Being male, African, and in the Senior or Teenager age group strongly correlates with higher watch hours.
 · Data Completeness: Users with Unknown race/province (e.g., infant & toddler profiles with no name/surname) show lower engagement or unassigned viewing, suggesting shared/family accounts or poor profile setup.
 
-3. Content Recommendations for Low-Consumption Days
+### 3. Content Recommendations for Low-Consumption Days
 
 Low-consumption days: Monday (3.62 hrs) and Wednesday (4.42 hrs).
 
@@ -94,7 +94,7 @@ Low-consumption days: Monday (3.62 hrs) and Wednesday (4.42 hrs).
 · Localized Soapies/News for Women: Monday/Wednesday afternoons in Eastern Cape and KZN should feature targeted Soapies (SawSee, Africa Magic) to grow female engagement.
 · Gamified Sports Previews: Create Monday "Matchweek Review" and Wednesday "Mid-week Sports Blitz" to bridge the gap between weekend live events.
 
-4. Initiatives to Grow the User Base
+### 4. Initiatives to Grow the User Base
 
 · "Sports + Music" Bundle Positioning: Market BrightTV as the ultimate home for Supersport Live Events + Music (Channel O/Trace). Acquire new users via targeted campaigns around major cricket/football tournaments.
 · Female & Eastern Cape Expansion: Eastern Cape has high female watch time; replicate this with targeted community/family packages and localized marketing in EC, KZN, and Limpopo.
@@ -104,7 +104,7 @@ Low-consumption days: Monday (3.62 hrs) and Wednesday (4.42 hrs).
 
 ---
 
-##🛠️ Methodology & Conversion Notes
+## Methodology & Conversion Notes🛠️
 
 · UTC to SAST Conversion: Raw timestamps (e.g., 18:09:00 UTC) were shifted +2 hours to align time_of_day and Day_Name correctly for South African local viewing habits.
 · Aggregation: Pivot tables in Watch_hours Categories and Viewerships sheets were cross-referenced against raw session records in Data.
