@@ -1,1 +1,29 @@
+Project Description: BrightTV Viewership Analytics Case Study
 
+📌 Overview
+
+This project presents an end-to-end viewership analytics case study for BrightTV, designed to support the CEO and Customer Value Management (CVM) team in growing the company’s subscription base within the current financial year. Using a dataset of 10,000 subscriber profiles and session-level viewing transactions, the analysis uncovers user behavior, consumption drivers, content performance, and actionable growth strategies.
+
+📂 Dataset & Scope
+
+· Data: Raw session-level transaction logs containing userID, timestamps (UTC), province, daypart, session duration buckets, watch hours/minutes, channel, content category, and subscriber demographics (race, sex, age group).
+· Watch_hours Categories: Pre-aggregated pivot summaries of watch hours by day of week, content genre, time of day, race, gender, and province.
+· Viewerships: Cross-tabulations of watch hours by age group vs. content category, user counts by province, and top 5 channels by unique users.
+· Dashboard: Empty template sheet intended for visualization output.
+
+Key Data Handling Notes:
+
+· Timestamps were supplied in UTC and converted to South African Standard Time (SAST / UTC+2) to accurately reflect local viewing patterns.
+· Consumption is split per session (one record per session per subscriber), totaling 37.30 watch hours across the sample.
+
+🎯 Core Business Questions Addressed
+
+1. User & Usage Trends: What are the demographic, geographic, and temporal patterns of BrightTV viewers?
+2. Consumption Drivers: Which factors (daypart, genre, age, session length) influence total watch time?
+3. Low-Consumption Day Strategy: What content should be scheduled on low-engagement days (Monday/Wednesday) to boost viewership?
+4. User Base Growth: What CVM initiatives can expand subscriptions and improve engagement?
+
+🛠️ Tools & Deliverables
+
+· Deliverables: Comprehensive README/KPI report and a 20-minute executive presentation structure.
+· Techniques: Data cleaning and Dashboards (timezone conversion, zero-duration handling), pivot aggregation, demographic segmentation, daypart analysis, and CVM strategy formulation.
